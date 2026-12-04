@@ -1,6 +1,6 @@
 cask "tics" do
-  version "0.4.1"
-  sha256 "600a0a20f89168f2de3d1b6e252524c7f4593d4f9cc6c0e67dc8a86649972b14"
+  version "0.4.2"
+  sha256 "613e96fb8c77f2a74689893f4085750d69e5f451d8280f83cd8433bb99190685"
 
   url "https://github.com/yestoall/tics/releases/download/v#{version}/TICS.dmg"
   name "TICS"
